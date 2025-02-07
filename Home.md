@@ -1,2 +1,2 @@
 
-[Trimble](https://github.com/minormobius/minormobius.github.io/wiki/Deep-Dive-into-Trimble-Technologies:-Innovation-at-the-Intersection-of-Geospatial-Solutions-and-Workplace-Culture)
+[trusted_execution_environments_for_agentic_ai](https://github.com/minormobius/minormobius.github.io/wiki/trusted_execution_environments_for_agentic_ai_06Feb2025)
